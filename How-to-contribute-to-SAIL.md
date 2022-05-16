@@ -22,7 +22,7 @@ git remote add upstream https://github.com/IBM/sail.git
 - Follow the code style of the project. Recommended: Use black as formatter and Pylint for linting.
 - If the project has tests, run them. Write or adapt tests as needed.
 
-## Update your fork with the Upstream
+## Update your fork with the upstream
 
 - If you created your fork a while ago be sure to pull upstream changes into your local repository regularly.
 - Fetch latest changes from upstream
