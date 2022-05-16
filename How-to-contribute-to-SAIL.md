@@ -1,6 +1,6 @@
 If you want to contribute to SAIL, submit a bug, feature requests, please follow the guidelines below.
 
-## Checkout fork and make changes
+## Create fork and make changes
 
 - Create a personal fork of SAIL on your Github.
 - Clone the personal fork on your local machine to which you'll then be allowed to push changes. 
