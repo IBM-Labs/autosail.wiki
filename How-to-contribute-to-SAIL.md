@@ -44,4 +44,5 @@ git merge upstream/main
 
 - Push your branch changes to your fork on Github, the remote `origin`.
 - From your fork open a pull request in the `main` branch assign it to [seshutir](https://github.com/seshutir) or [dhavalsalwala](https://github.com/dhavalsalwala).
+- Link your pull request with the corresponding [issue](https://github.com/IBM/sail/issues).
 - Once the pull request is approved and merged, you can pull the changes from `upstream` to your local repos.
