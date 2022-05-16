@@ -6,6 +6,7 @@ If you want to contribute to SAIL, submit a bug, feature requests, please follow
 - Clone the personal fork on your local machine to which you'll then be allowed to push changes. 
 ```shell
 git clone https://github.com/<USER_NAME>/sail.git
+cd sail
 ```
 - Your remote repo on Github is called `origin`. Check using the below command.
 ```shell
@@ -15,6 +16,7 @@ git status
 ```shell
 git remote add upstream https://github.com/IBM/sail.git
 ```
+- Post about your intended feature/bug in an [issue](https://github.com/IBM/sail/issues)
 - Create a new branch from `main` to work on!
 - Implement your changes, comment your code and write unit tests. 
 - Follow the code style of the project. Recommended: Use black as formatter and Pylint for linting.
