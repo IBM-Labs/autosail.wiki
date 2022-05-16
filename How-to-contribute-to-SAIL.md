@@ -41,5 +41,5 @@ git merge upstream/main
 ## Push your code and create pull request.
 
 - Push your branch changes to your fork on Github, the remote `origin`.
-- From your fork open a pull request in the `main` branch.
+- From your fork open a pull request in the `main` branch assign it to `seshutir` or `dhavalsalwala`.
 - Once the pull request is approved and merged, you can pull the changes from `upstream` to your local repos.
