@@ -17,7 +17,7 @@
 
 ## What is SAIL?
 
-The library is for experimenting with streaming processing engines (SPEs) and incremental machine learning (IML) models. The main features of Sail are:
+SAIL is a python library for experimenting with streaming processing engines (SPEs) and incremental machine learning (IML) models. The main features of Sail are:
 
 - Common interface for all incremental models available in libraries like Scikit-Learn, Pytorch, Keras and River.
 - Distributed computing for model selection, ensembling etc.
