@@ -42,9 +42,9 @@ SAIL could have been parallelized using Spark as well. However, to keep the stre
 
 <a name="architecture" />
 
-## SAIL Architecture and Model Framework
+## SAIL Architecture
 
-### SAIL Architecture
+### SAIL Pipeline
 
 [[images/architecture.png]]
 
