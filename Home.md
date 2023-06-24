@@ -4,8 +4,10 @@
 1. <a href="#purpose">Difference with River and other existing incremental machine learning libraries.</a>
 1. <a href="#comparison_with_ray">Spark vs Ray for incremental models.</a>
 1. <a href="#architecture">SAIL Architecture.</a>
-
-- [Contributing to SAIL](https://github.com/IBM/sail/wiki/How-to-contribute-to-SAIL)
+1. [Contributing to SAIL code](https://github.com/IBM/sail/wiki/How-to-contribute-to-SAIL)
+1. [Introduction to SAIL Models](https://github.com/IBM/sail/wiki/How-to-contribute-to-SAIL)
+1. [A guide to SAIL Pipeline](https://github.com/IBM/sail/wiki/How-to-contribute-to-SAIL)
+1. [Getting started with SAIL AutoML](https://github.com/IBM/sail/wiki/How-to-contribute-to-SAIL)
 
 <a name="what" />
 
