@@ -4,6 +4,8 @@
 
 SAIL provides wrappers for machine learning models created using popular machine learning (ML) libraries. It wraps ML models and exposes Scikit-learn like APIs for uniform experiences across the SAIL Ecosystem - Models, Training and Pipelines.
 
+The SAIL Model is an abstract layer that enforces and provides standard APIs to access ML models built using libraries like PyTorch, Keras, River and Scikit-learn. It follows Scikit-learn-like terminology and routines and provides a consistent experience across cross-library model training. The Model API inside the SAIL Pipeline complements the SAIL Model with Distributed Hyper-parameter Optimisation (HPO), model selection and incremental training operations. It has broad applicability with choices of fitting the estimator from scratch or partially fitting a trained estimator on the new data.
+
 SAIL contains wrappers for:
 
 - River
