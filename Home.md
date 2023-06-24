@@ -1,4 +1,4 @@
-## Welcome to the sail wiki!
+## Welcome to the SAIL wiki!
 
 1. <a href="#what">What is SAIL?</a>
 1. <a href="#purpose">Difference with River and other existing incremental machine learning libraries.</a>
