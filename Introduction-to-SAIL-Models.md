@@ -12,4 +12,4 @@ SAIL contains wrappers for:
 - SAIL native models
 - Ensemble models via Scikit-multiflow
 
-Once wrapped inside a SAIL wrapper, the ML model can be used interchangeably with SAIL Pipelines, SAIL AutoML, and distributed training using the Ray API.
+Once wrapped inside a SAIL wrapper, the ML model can be used interchangeably with SAIL Pipelines, SAIL AutoML, and distributed training / tuning using the Ray API.
