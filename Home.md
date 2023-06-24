@@ -1,17 +1,18 @@
 ## Welcome to the sail wiki!
 
-1. <a href="#what">What Is SAIL?</a>
+1. <a href="#what">What is SAIL?</a>
 1. <a href="#purpose">Difference with River and other existing incremental machine learning libraries.</a>
 1. <a href="#comparison_with_ray">Spark vs Ray for incremental models.</a>
 1. <a href="#architecture">SAIL Architecture.</a>
 1. [Contributing to SAIL code](https://github.com/IBM/sail/wiki/How-to-contribute-to-SAIL)
-1. [Introduction to SAIL Models](https://github.com/IBM/sail/wiki/How-to-contribute-to-SAIL)
-1. [A guide to SAIL Pipeline](https://github.com/IBM/sail/wiki/How-to-contribute-to-SAIL)
-1. [Getting started with SAIL AutoML](https://github.com/IBM/sail/wiki/How-to-contribute-to-SAIL)
+1. [Developer's Guide](https://github.com/IBM/sail/wiki/Developer-Guidelines)
+1. [Introduction to SAIL Models](https://github.com/IBM/sail/wiki/Introduction-to-SAIL-Models)
+1. [A guide to SAIL Pipeline](https://github.com/IBM/sail/wiki/A-guide-to-SAIL-Pipeline)
+1. [Getting started with SAIL AutoML](https://github.com/IBM/sail/wiki/Getting-started-with-SAIL-AutoML)
 
 <a name="what" />
 
-## What Is SAIL?
+## What is SAIL?
 
 The library is for experimenting with streaming processing engines (SPEs) and incremental machine learning (IML) models. The main features of Sail are:
 
