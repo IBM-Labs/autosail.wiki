@@ -13,3 +13,11 @@ SAIL contains wrappers for:
 - Ensemble models via Scikit-multiflow
 
 Once wrapped inside a SAIL wrapper, the ML model can be used interchangeably with SAIL Pipelines, SAIL AutoML, and distributed training / tuning using the Ray API.
+
+## Model Implementations
+
+SAIL models are available at `sail/models`
+
+## Serialisation
+
+SAIL models are injected with serialisation APIs via a mixin class at the base level. Hence, all SAIL models have `save_model` and `load_model` routines by default. Please check tests classes in `tests/models`.
