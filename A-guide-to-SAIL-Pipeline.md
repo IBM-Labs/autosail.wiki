@@ -41,7 +41,7 @@ params_grid = [
 ]
 ```
 
-## Create Model Instance
+## Create SAILAutoPipeline Instance
 
 ```python
 auto_pipeline = SAILAutoPipeline(
@@ -62,9 +62,23 @@ auto_pipeline = SAILAutoPipeline(
 )
 ```
 
-## Start Training
+As shown above, SAILAutoPipeline class takes in the following parameters:
+
+- pipeline: instance of SAIL Pipeline
+- pipeline_params_grid: parameters for Hyper-parameter tuning.
+- search_data_size: batch size to use for tuning.
+- search_method: Tuning function from Ray Tune.
+- search_method_params: search parameters of Tuning function
+- drift_detector: Instance of drift detector from River Library
+- pipeline_strategy: One of the Pipeline Strategies.
+
+## Collect data and Start Training
 
 ```python
+X = pd.read_csv("datasets/agrawal.csv").head(50000)
+y = X["class"]
+X.drop("class", axis=1, inplace=True)
+
 y_preds = []
 y_true = []
 batch_size = 50
@@ -91,6 +105,8 @@ from sklearn.metrics import confusion_matrix, classification_report
 print(classification_report(y_true, y_preds))
 ```
 
+[[images/report.png]]
+
 ## Plot confusion matrix
 
 ```python
@@ -99,3 +115,5 @@ import seaborn as sns
 cf_matrix = confusion_matrix(y_true, y_preds)
 sns.heatmap(cf_matrix/np.sum(cf_matrix), annot=True, fmt='.2%', cmap='Blues')
 ```
+
+[[images/confusion_matrix.png]]
