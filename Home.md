@@ -36,4 +36,6 @@ Sail could have been parallelized using Spark as well. However, to keep the stre
 
 <a name="architecture" />
 
+## SAIL Architecture
+
 [[images/architecture.png]]
