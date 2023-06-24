@@ -4,7 +4,7 @@ Examples and notebooks are located in the `examples` and `notebook` respectively
 pip install -e ".[examples]"
 ```
 
-## Example Notebooks
+## Notebooks
 
 **SAIL Models**
 
