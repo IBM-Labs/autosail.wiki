@@ -44,7 +44,7 @@ pip install --upgrade pip
 
 ## 2. Installing from our github.com release page
 
-Download a release from our [github release page](https://github.ibm.com/ibm/sail/releases) and then install it directly with pip. For example (your version might be different):
+Download a release from our [github release page](https://github.com/IBM/sail/releases) and then install it directly with pip. For example (your version might be different):
 
 ```bash
 pip install "sail-0.3.1.zip[all]"
