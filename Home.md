@@ -44,8 +44,8 @@ Sail could have been parallelized using Spark as well. However, to keep the stre
 
 ## SAIL Architecture and Model Framework
 
-SAIL Architecture
+### SAIL Architecture
 [[images/architecture.png]]
 
-Model Framework
+### Model Framework
 [[images/model_framework.png]]
