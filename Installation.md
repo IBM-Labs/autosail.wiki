@@ -16,8 +16,6 @@
 
   - You need to have the Xcode command line developer tools installed. You can do this by entering `xcode-select --install` from a terminal session and following the installer's directions from there;
 
-  - There have been some reported issues installing xgboost on the Mac. For example see [this issue](https://github.com/dmlc/xgboost/issues/4477). The workaround there seems to be to make sure you have brew installed and do `brew install libomp`.
-
 - The SAIL currently requires python >=3.8 and <=3.9. Any python interpreter in this version range should do but we **strongly** recommend that you use an anonconda/miniconda-based virtual environment. We recommend creating a dedicated virtual environment (e.g,. `conda) to avoid dependency clashes with other python libraries you might use. The SAIL developers currently use this approach so this is the one that has naturally been best tested internally.
 
 # Installation
