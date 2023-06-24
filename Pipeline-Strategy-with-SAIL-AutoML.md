@@ -38,3 +38,46 @@ This is the most extreme case of all the pipeline strategies. It should only be 
 [[images/periodic_restart.png]]
 
 The strategy collects an initial data batch, finds the best pipeline through SAIL AutoML, and monitors its performance using the scoring function. There is no drift detection. It re-run SAIL AutoML from scratch on the next batch of data. After the initial run, the strategy runs in a cycle, indicated by green boxes, as shown in Figure 9.
+
+## Add a new Pipeline Strategy
+
+Pipeline Strategy helps adapt AutoML methods to data drift and guide them to faster convergence. Pipeline strategy act as a blueprint for AutoML training. It defines all the aspects of pipeline training, from data collection to tuning pipelines to monitoring and re-training. The following manual show a step-by-step guide to implementing a Pipeline Strategy class in SAIL AutoML.
+
+1. Create a pipeline strategy class in pipeline_strategy.py (e.g. DetectAndIncrement)
+
+src/sail/models/auto_ml/pipeline_strategy.py
+
+[[images/pipeline_strategy_class.png]]
+
+2. As shown in step 1, every pipeline strategy class needs to extend base PipelineStrategy. The mandatory arguments are search_method, search_data_size, cumulative_scorer and drift_detector. Information about these parameters is available in Section 3.3.
+
+3. Pipeline operations are defined as an element of a LinkedList. Create a LinkedList of the type PipelineActions, refer Figure 13. Add pipeline operations as an action to the PipelineActions. You can select any pipeline operation from the PipelineActionType Enums. A new operation should go here first.
+
+src/sail/models/auto_ml/base_strategy.py
+[[images/enums.png]]
+
+4. Add your pipeline strategy class as a string in the defined_strategies class variable of the base class.
+
+src/sail/models/auto_ml/base_strategy.py
+[[images/defined_strategies.png]]
+
+5. You can override any base class methods (i.e. default pipeline operation implementations) in your pipeline strategy class as per the need. For example, \_detect_drift is overridden in DetectAndIncrement, shown in step 1. Methods that can be overridden are as follows:
+
+src/sail/models/auto_ml/base_strategy.py
+
+class: PipelineStrategy
+
+methods:
+
+- \_find_best_pipeline
+- \_cumulative_scoring
+- \_partial_fit_model
+- \_fit_model
+- \_detect_drift
+
+6. If you add a new pipeline operation by defining a new Enum in PipelineActionType, operation implementation must exist in the next() method. See the DATA_COLLECTION operation below.
+
+src/sail/models/auto_ml/base_strategy.py
+[[images/base_class.png]]
+
+7. That’s all the details. The pipeline strategy is called internally by SAILAutoPipeline class during the training phase. The steps defined in the PipelineActions execute in the order.
