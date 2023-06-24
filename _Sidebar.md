@@ -6,3 +6,4 @@
 - [Getting started with SAIL AutoML](https://github.com/IBM/sail/wiki/Getting-started-with-SAIL-AutoML)
 - [Pipeline Strategy with SAIL AutoML](https://github.com/IBM/sail/wiki/Pipeline-Strategy-with-SAIL-AutoML)
 - [Examples and Notebooks](https://github.com/IBM/sail/wiki/Examples-and-Notebooks)
+- [References](https://github.com/IBM/sail/wiki/References)
