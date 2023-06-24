@@ -1,0 +1,8 @@
+- Chollet, Francois and others. 2015. Keras. 
+- J., Charles R. Harris and K. Jarrod Millman and J. van der Walt et al. 2020. “Array programming with NumPy.” Nature (Springer Science and Business Media {LLC}) 585 (7825): 357--362.
+- Kasneci, Johannes Haug and Effi Tramountani and Gjergji. 2022. “Standardized Evaluation of Machine Learning Methods for Evolving Data Streams.” arXiv.
+- Montiel, Jacob and Halford, Max and Mastelini, Saulo Martiello and Bolmier, Geoffrey and Sourty, Raphael and Vaysse, Robin and Zouitine, Adil and Gomes, Heitor Murilo and Read, Jesse and Abdessalem, Talel and other. 2021. “River: machine learning for streaming data in Python.”
+- pandas, The development team. 2020. “Pandas.” Edited by Zenodo. Zenodo, Feb.
+- Paszke, Adam and Gross, Sam and Massa, Francisco and Lerer, Adam and Bradbury, James and Chanan, Gregory and Killeen, Trevor and Lin, Zeming and Gimelshein, Natalia and Antiga, Luca and Desmaison, Alban and Kopf, Andreas and Yang, Edward and DeVito, Zacha. 2019. PyTorch: An Imperative Style, High-Performance Deep Learning Library. Curran Associates, Inc.
+- Pedregosa, F. and Varoquaux, G. and Gramfort, A. and Michel, V. and Thirion, B. and Grisel, O. and Blondel, M. and Prettenhofer, P. and Weiss, R. and Dubourg, V. and Vanderplas, J. and Passos, A. and Cournapeau, D. and Brucher, M. and Perrot, M. and Duche. 2011. “Scikit-learn: Machine Learning in Python.” Journal of Machine Learning Research 12: 2825--2830.
+- Philipp, Moritz and Robert, Nishihara and Stephanie, Wang and Alexey, Tumanov and Richard, Liaw and Eric, Liang and William, Paul and Michael, Jordan and Ion, Stoica. 2017. “Ray: {A} Distributed Framework for Emerging {AI} Applications.” CoRR abs/1712.05889.
