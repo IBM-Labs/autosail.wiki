@@ -5,4 +5,4 @@
 - [A guide to SAIL Pipeline](https://github.com/IBM/sail/wiki/A-guide-to-SAIL-Pipeline)
 - [Getting started with SAIL AutoML](https://github.com/IBM/sail/wiki/Getting-started-with-SAIL-AutoML)
 - [Pipeline Strategy with SAIL AutoML](https://github.com/IBM/sail/wiki/Pipeline-Strategy-with-SAIL-AutoML)
-- [Examples and Notebooks](https://github.com/IBM/sail/wiki/Examples-Notebooks)
+- [Examples and Notebooks](https://github.com/IBM/sail/wiki/Examples-and-Notebooks)

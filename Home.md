@@ -11,7 +11,7 @@
 1. [A guide to SAIL Pipeline](https://github.com/IBM/sail/wiki/A-guide-to-SAIL-Pipeline)
 1. [Getting started with SAIL AutoML](https://github.com/IBM/sail/wiki/Getting-started-with-SAIL-AutoML)
 1. [Pipeline Strategy with SAIL AutoML](https://github.com/IBM/sail/wiki/Pipeline-Strategy-with-SAIL-AutoML)
-1. [Examples and Notebooks](https://github.com/IBM/sail/wiki/Examples-Notebooks)
+1. [Examples and Notebooks](https://github.com/IBM/sail/wiki/Examples-and-Notebooks)
 
 <a name="what" />
 
@@ -45,7 +45,9 @@ Sail could have been parallelized using Spark as well. However, to keep the stre
 ## SAIL Architecture and Model Framework
 
 ### SAIL Architecture
+
 [[images/architecture.png]]
 
 ### Model Framework
+
 [[images/model_framework.png]]
