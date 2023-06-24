@@ -51,7 +51,7 @@ params_grid = [
 ]
 ```
 
-### Create SAILAutoPipeline Instance
+### Create SAILAutoPipeline instance
 
 ```python
 auto_pipeline = SAILAutoPipeline(
@@ -82,7 +82,7 @@ As shown above, SAILAutoPipeline class takes in the following parameters:
 - drift_detector: Instance of drift detector from River Library
 - pipeline_strategy: One of the Pipeline Strategies.
 
-### Collect data and Start Training
+### Collect data and start training
 
 ```python
 X = pd.read_csv("datasets/agrawal.csv").head(50000)
