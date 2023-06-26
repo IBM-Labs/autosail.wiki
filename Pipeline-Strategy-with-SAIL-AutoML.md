@@ -39,6 +39,14 @@ This is the most extreme case of all the pipeline strategies. It should only be 
 
 The strategy collects an initial data batch, finds the best pipeline through SAIL AutoML, and monitors its performance using the scoring function. There is no drift detection. It re-run SAIL AutoML from scratch on the next batch of data. After the initial run, the strategy runs in a cycle, indicated by green boxes, as shown in the above figure.
 
+## Prequential Pipeline Selection
+
+Prequential pipeline selection is available for SAIL Pipeline. It enables incremental learning i.e. test-then-train paradigm for the given pipeline. In incremental learning, arriving data batch is used to calculate the performance (test) and then partially updating the model (train) in the next step.
+
+[[images/prequential.png]]
+
+In SAIL, prequential learning can occur over a batch, which uses data chunks of size n instead of individual instances. Accuracy changes incrementally as new data batch arrives. This method is useful to evaluate models in case of sudden concept drift. Although the machine learning pipeline is shown to yield lower accuracy at the beginning, the accuracy eventually increases as new data arrives.
+
 ## Add a new Pipeline Strategy
 
 Pipeline Strategy helps adapt AutoML methods to data drift and guide them to faster convergence. Pipeline strategy act as a blueprint for AutoML training. It defines all the aspects of pipeline training, from data collection to tuning pipelines to monitoring and re-training. The following manual show a step-by-step guide to implementing a Pipeline Strategy class in SAIL AutoML.
