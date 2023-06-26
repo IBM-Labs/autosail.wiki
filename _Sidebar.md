@@ -4,6 +4,7 @@
 - [Introduction to SAIL Models](https://github.com/IBM/sail/wiki/Introduction-to-SAIL-Models)
 - [A guide to SAIL Pipeline](https://github.com/IBM/sail/wiki/A-guide-to-SAIL-Pipeline)
 - [Getting started with SAIL AutoML](https://github.com/IBM/sail/wiki/Getting-started-with-SAIL-AutoML)
+- [Step by step guide to AutoML training](https://github.com/IBM/sail/wiki/Step-by-step-guide-to-AutoML-training)
 - [Pipeline Strategy with SAIL AutoML](https://github.com/IBM/sail/wiki/Pipeline-Strategy-with-SAIL-AutoML)
 - [Examples and Notebooks](https://github.com/IBM/sail/wiki/Examples-and-Notebooks)
 - [References](https://github.com/IBM/sail/wiki/References)

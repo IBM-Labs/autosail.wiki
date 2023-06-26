@@ -10,6 +10,7 @@
 1. [Introduction to SAIL Models](https://github.com/IBM/sail/wiki/Introduction-to-SAIL-Models)
 1. [A guide to SAIL Pipeline](https://github.com/IBM/sail/wiki/A-guide-to-SAIL-Pipeline)
 1. [Getting started with SAIL AutoML](https://github.com/IBM/sail/wiki/Getting-started-with-SAIL-AutoML)
+1. [Step by step guide to AutoML training](https://github.com/IBM/sail/wiki/Step-by-step-guide-to-AutoML-training)
 1. [Pipeline Strategy with SAIL AutoML](https://github.com/IBM/sail/wiki/Pipeline-Strategy-with-SAIL-AutoML)
 1. [Examples and Notebooks](https://github.com/IBM/sail/wiki/Examples-and-Notebooks)
 
