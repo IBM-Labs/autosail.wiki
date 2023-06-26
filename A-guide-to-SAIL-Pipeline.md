@@ -25,6 +25,9 @@ random_forest = AdaptiveRandomForestClassifier(n_models=10)
 
 Define steps i.e. a list of transformers. The last element of the list must be an estimator, either a classifier or regressor. The estimator can be an incremental model or a "passthrough". The value "passthrough" indicates that it will get replaced with different estimators during the tuning process. SAIL Pipeline takes in a list containing transformers chain.
 
+- Choose transformer from sail/transformers.
+- Currently, SAIL supports mix and match of transformers from river and scikit-learn packages.
+
 ```python
 steps = [
     ("Imputer", SimpleImputer(missing_values=np.nan, strategy="mean")),
@@ -34,7 +37,10 @@ steps = [
 sail_pipeline = SAILPipeline(steps=steps)
 ```
 
-### Define hyper-parameters grid to tune
+### Define hyper-parameters grid to explore with SAILAutoPipeline.
+
+- Here, “passthrough” indicates that no transformer should be passed.
+- Support passing in a list of dictionaries.
 
 ```shell
 params_grid = [
@@ -51,13 +57,12 @@ params_grid = [
 ]
 ```
 
-### Create SAILAutoPipeline instance
+### Create an instance of the SAILAutoPipeline
 
 ```python
 auto_pipeline = SAILAutoPipeline(
     pipeline=sail_pipeline,
     pipeline_params_grid=params_grid,
-    search_data_size=1000,
     search_method=SAILTuneGridSearchCV,
     search_method_params={
         "max_iters": 1,
@@ -67,6 +72,9 @@ auto_pipeline = SAILAutoPipeline(
         "pipeline_auto_early_stop": False,
         "keep_best_configurations": 2
     },
+    search_data_size=1000,
+    incremental_training=True,
+    scoring=metrics.Accuracy,
     drift_detector=ADWIN(delta=0.001),
     pipeline_strategy="DetectAndIncrement",
 )
@@ -74,15 +82,20 @@ auto_pipeline = SAILAutoPipeline(
 
 As shown above, SAILAutoPipeline class takes in the following parameters:
 
-- pipeline: instance of SAIL Pipeline
-- pipeline_params_grid: parameters for Hyper-parameter tuning.
+- pipeline: instance of the SAIL Pipeline
+- pipeline_params_grid: parameters for Hyper-parameters tuning.
+- search_method: Tuning method from Ray Tune mainly TuneGridSearchCV and TuneSearchCV.
+- search_method_params: search parameters to pass to the tuning method.
 - search_data_size: batch size to use for tuning.
-- search_method: Tuning function from Ray Tune.
-- search_method_params: search parameters of Tuning function
-- drift_detector: Instance of drift detector from River Library
+- incremental_training: continue incremental learning in SAILAutoPipeline after the best pipeline is selected.
+- scoring: the scoring metric to track cumulative evaluation of the best pipeline. It must be from rivers.metrics.
+- drift_detector: instance of drift detector from River Library
 - pipeline_strategy: One of the Pipeline Strategies.
 
 ### Collect data and start training
+
+- Invoke SAILAutoPipeline.train() method with the input features (X) and target variable (y).
+- Optionally, it is required to pass classifier_classes, containing all eligible class labels, if incremental training is enabled and the final estimator is a classifier.
 
 ```python
 X = pd.read_csv("datasets/agrawal.csv").head(50000)
@@ -104,11 +117,11 @@ for end in range(50, 2001, batch_size):
         y_preds.extend(list(preds))
         y_true.extend(list(y_train))
 
-    auto_pipeline.train(X_train, y_train)
+    auto_pipeline.train(X_train, y_train, classifier__classes=[1, 0])
     start = end
 ```
 
-### Report performance
+### Get classification report of the SAIL Pipeline
 
 ```python
 from sklearn.metrics import confusion_matrix, classification_report
