@@ -23,8 +23,21 @@
 ## 1. Installing from public PyPI repository
 
 ```bash
-pip install "sail[all]"
+pip install "sail[<OPTION>]"
 ```
+
+Supported `OPTION` include:
+
+- tensorflow
+- tensorflow_arm64
+- pytorch
+- river
+- ray
+- dev
+- tests
+- examples : to run notebooks and examples
+- all : all of the above
+- all_arm64 : Apple ARM64 version all of the above
 
 _Note: you can add `--upgrade` to the command above to upgrade your installation to the latest version if you already have the SAIL installed_
 
@@ -47,7 +60,7 @@ pip install --upgrade pip
 Download a release from our [github release page](https://github.com/IBM/sail/releases) and then install it directly with pip. For example (your version might be different):
 
 ```bash
-pip install "sail-0.3.1.zip[all]"
+pip install "sail-0.6.4.zip[all]"
 ```
 
 **From there follow the same steps following the `pip install` in option one above.**
@@ -74,9 +87,3 @@ Supported `OPTION` include:
 - examples : to run notebooks and examples
 - all : all of the above
 - all_arm64 : Apple ARM64 version all of the above
-
-Sail has an additional dependency on Scikit-Multiflow which can be installed as follows:
-
-```sh
-pip install scikit-multiflow==0.5.3
-```
