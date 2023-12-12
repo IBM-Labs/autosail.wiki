@@ -22,7 +22,7 @@ SAIL is a python library for experimenting with streaming processing engines (SP
 
 - Common interface for all incremental models available in libraries like Scikit-Learn, Pytorch, Keras and River.
 - Distributed computing for model selection, ensembling etc.
-- Hyperparameter optimization for incremental models (TODO).
+- Hyperparameter optimization for incremental models.
 - Interface and pipelines that implement incremental models for both offline and online learning.
 
 <a name="purpose" />
